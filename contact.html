@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="globals.css" />
+
+    <title>Contact Us - Automotive Website Design</title>
+  </head>
+  <body>
+    <div className="min-h-screen bg-gray-50">
+      <!-- Header -->
+      <header class="bg-white sticky top-0 z-50">
+        <!-- Top bar with links -->
+        <div class="border-b border-gray-200">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-10 text-sm">
+              <nav class="hidden md:flex items-center gap-6">
+                <a
+                  href="tel:0528-123456"
+                  class="text-gray-600 hover:text-[#B8956A] transition-colors"
+                >
+                  0528 - 123 456
+                </a>
+                <a
+                  href="mailto:info@veenstraverkoop.nl"
+                  class="text-gray-600 hover:text-[#B8956A] transition-colors"
+                >
+                  info@veenstraverkoop.nl
+                </a>
+              </nav>
+
+              <!-- Reviews & BOVAG -->
+              <div class="flex items-center gap-6">
+                <!-- Google Reviews -->
+                <a
+                  href="https://g.page/r/YOUR_GOOGLE_REVIEW_LINK/review"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 hover:opacity-80 transition-opacity"
+                >
+                  <div class="flex items-center gap-1">
+                    <!-- Star Icon (filled) x5 -->
+                    <svg
+                      class="h-3 w-3 text-yellow-500 fill-yellow-500"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      />
+                    </svg>
+                    <svg
+                      class="h-3 w-3 text-yellow-500 fill-yellow-500"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      />
+                    </svg>
+                    <svg
+                      class="h-3 w-3 text-yellow-500 fill-yellow-500"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      />
+                    </svg>
+                    <svg
+                      class="h-3 w-3 text-yellow-500 fill-yellow-500"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      />
+                    </svg>
+                    <svg
+                      class="h-3 w-3 text-yellow-500 fill-yellow-500"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      />
+                    </svg>
+                  </div>
+                  <span class="text-xs text-gray-900"
+                    >Klanten beoordelen ons met een 4.4 uit 5</span
+                  >
+                </a>
+
+                <!-- BOVAG Logo -->
+                <a
+                  href="https://www.bovag.nl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 hover:opacity-80 transition-opacity"
+                >
+                  <img
+                    src="./assets/images/bovag-logo.avif"
+                    alt="BOVAG auto's"
+                    class="h-6 w-auto"
+                  />
+                  <span class="text-xs text-gray-600">BOVAG auto's</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main header -->
+        <div class="border-b border-gray-200">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+              <!-- Logo -->
+              <div class="flex items-center">
+                <span
+                  class="text-[#B8956A] tracking-wider"
+                  style="
+                    font-size: 2rem;
+                    font-family: system-ui, -apple-system, sans-serif;
+                  "
+                >
+                  VEENSTRA VERKOOP
+                </span>
+              </div>
+
+              <!-- Main navigation -->
+              <nav class="hidden lg:flex items-center gap-1">
+                <a
+                  href="#occasions"
+                  class="px-4 py-2 hover:bg-gray-50 rounded transition-colors"
+                >
+                  Occasions
+                </a>
+                <div class="relative group">
+                  <button
+                    class="px-4 py-2 hover:bg-gray-50 rounded flex items-center gap-1 transition-colors"
+                  >
+                    Lease aanbod
+                    <!-- ChevronDown Icon -->
+                    <svg
+                      class="h-4 w-4"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m6 9 6 6 6-6" />
+                    </svg>
+                  </button>
+                  <!-- Dropdown submenu -->
+                  <div
+                    class="absolute top-full left-0 mt-1 bg-white border border-gray-200 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 min-w-[200px]"
+                  >
+                    <a
+                      href="#lease-calculator"
+                      class="block px-4 py-2 hover:bg-gray-50 transition-colors"
+                    >
+                      Leasecalculator
+                    </a>
+                    <a
+                      href="#lease-terms"
+                      class="block px-4 py-2 hover:bg-gray-50 transition-colors"
+                    >
+                      Onze voorwaarden
+                    </a>
+                  </div>
+                </div>
+                <a
+                  href="#contact"
+                  class="px-4 py-2 hover:bg-gray-50 rounded transition-colors"
+                >
+                  Contact
+                </a>
+                <a
+                  href="#about"
+                  class="px-4 py-2 hover:bg-gray-50 rounded transition-colors"
+                >
+                  Over ons
+                </a>
+              </nav>
+
+              <!-- Right side actions -->
+              <div class="flex items-center gap-3">
+                <button
+                  id="searchToggle"
+                  class="flex flex-col items-center text-gray-600 hover:text-[#B8956A] transition-colors"
+                >
+                  <!-- Search Icon -->
+                  <svg
+                    class="h-5 w-5"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <span class="text-xs">Zoeken</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breadcrumb (hidden by default, show when not on home page) -->
+        <div id="breadcrumb" class="border-b border-gray-100 bg-gray-50">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center gap-2 h-12 text-sm">
+              <a href="#home" class="text-gray-600 hover:text-gray-900">
+                Home
+              </a>
+              <span class="text-gray-400">&gt;</span>
+              <a href="#voorraad" class="text-gray-600 hover:text-gray-900">
+                Voorraad
+              </a>
+              <!-- Dynamic vehicle breadcrumb will be inserted here via JavaScript -->
+              <span id="vehicleBreadcrumb"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search dialog (hidden by default) -->
+        <div id="searchDialog" class="hidden">
+          <!-- Backdrop -->
+          <div id="searchBackdrop" class="fixed inset-0 bg-black/20 z-50"></div>
+
+          <!-- Search panel -->
+          <div
+            class="fixed top-[110px] left-0 right-0 z-50 bg-white shadow-xl border-b border-gray-200"
+          >
+            <div class="container mx-auto px-4 py-6">
+              <!-- Search input with close button -->
+              <div class="flex items-center gap-4 mb-6">
+                <div class="relative flex-1">
+                  <!-- Search Icon -->
+                  <svg
+                    class="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Waar ben je naar op zoek?"
+                    data-slot="input"
+                    class="file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 flex w-full min-w-0 rounded-md border border-border px-3 py-1 text-base bg-input-background transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive pl-10 h-12"
+                  />
+                </div>
+                <button
+                  id="searchClose"
+                  class="w-10 h-10 flex items-center justify-center hover:bg-gray-100 rounded-full transition-colors"
+                >
+                  <!-- X Icon -->
+                  <svg
+                    class="h-5 w-5 text-gray-600"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M18 6 6 18" />
+                    <path d="m6 6 12 12" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Suggestions -->
+              <div>
+                <p class="text-sm text-gray-600 mb-4">Onze suggesties</p>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+                  <!-- Suggestion 1: Car -->
+                  <a
+                    href="#cars"
+                    class="group flex items-start gap-2 p-3 bg-gray-50 rounded-lg hover:bg-[#B8956A]/10 hover:border-[#B8956A] border border-transparent transition-all"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm"
+                    >
+                      <!-- Car Icon -->
+                      <svg
+                        class="h-5 w-5 text-gray-600 group-hover:text-[#B8956A] transition-colors"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"
+                        />
+                        <circle cx="7" cy="17" r="2" />
+                        <path d="M9 17h6" />
+                        <circle cx="17" cy="17" r="2" />
+                      </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <h4
+                        class="text-gray-900 group-hover:text-[#B8956A] transition-colors mb-1"
+                      >
+                        Opzoek naar een auto?
+                      </h4>
+                      <p class="text-xs text-gray-500 line-clamp-2">
+                        Bekijk ons ruime aanbod personenwagens
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Suggestion 2: Financing -->
+                  <a
+                    href="#financing"
+                    class="group flex items-start gap-2 p-3 bg-gray-50 rounded-lg hover:bg-[#B8956A]/10 hover:border-[#B8956A] border border-transparent transition-all"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm"
+                    >
+                      <!-- Truck Icon -->
+                      <svg
+                        class="h-5 w-5 text-gray-600 group-hover:text-[#B8956A] transition-colors"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"
+                        />
+                        <path d="M15 18H9" />
+                        <path
+                          d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"
+                        />
+                        <circle cx="17" cy="18" r="2" />
+                        <circle cx="7" cy="18" r="2" />
+                      </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <h4
+                        class="text-gray-900 group-hover:text-[#B8956A] transition-colors mb-1"
+                      >
+                        Op zoek naar financieringsmogelijkheden?
+                      </h4>
+                      <p class="text-xs text-gray-500 line-clamp-2">
+                        Ontdek onze financierings- en leaseopties
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Suggestion 3: Maintenance -->
+                  <a
+                    href="#maintenance"
+                    class="group flex items-start gap-2 p-3 bg-gray-50 rounded-lg hover:bg-[#B8956A]/10 hover:border-[#B8956A] border border-transparent transition-all"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm"
+                    >
+                      <!-- Wrench Icon -->
+                      <svg
+                        class="h-5 w-5 text-gray-600 group-hover:text-[#B8956A] transition-colors"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                        />
+                      </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <h4
+                        class="text-gray-900 group-hover:text-[#B8956A] transition-colors mb-1"
+                      >
+                        Onderhoud nodig?
+                      </h4>
+                      <p class="text-xs text-gray-500 line-clamp-2">
+                        Plan een werkplaatsafspraak in
+                      </p>
+                    </div>
+                  </a>
+
+                  <!-- Suggestion 4: Test Drive -->
+                  <a
+                    href="#testdrive"
+                    class="group flex items-start gap-2 p-3 bg-gray-50 rounded-lg hover:bg-[#B8956A]/10 hover:border-[#B8956A] border border-transparent transition-all"
+                  >
+                    <div
+                      class="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm"
+                    >
+                      <!-- Calendar Icon -->
+                      <svg
+                        class="h-5 w-5 text-gray-600 group-hover:text-[#B8956A] transition-colors"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M8 2v4" />
+                        <path d="M16 2v4" />
+                        <rect width="18" height="18" x="3" y="4" rx="2" />
+                        <path d="M3 10h18" />
+                      </svg>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                      <h4
+                        class="text-gray-900 group-hover:text-[#B8956A] transition-colors mb-1"
+                      >
+                        Proefrit maken?
+                      </h4>
+                      <p class="text-xs text-gray-500 line-clamp-2">
+                        Maak een afspraak voor een proefrit
+                      </p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div className="min-h-screen bg-gray-50">
+        <!-- Hero Section -->
+        <section class="relative bg-gray-900 text-white py-20">
+          <div class="absolute inset-0 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1760092856749-31c8d5d28746?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYXIlMjBkZWFsZXJzaGlwJTIwc2hvd3Jvb20lMjBtb2Rlcm58ZW58MXx8fHwxNzY0MDIxOTUzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+              alt="Contact Veenstra Verkoop"
+              class="w-full h-full object-cover opacity-30"
+              loading="lazy"
+            />
+          </div>
+          <div class="container mx-auto px-8 md:px-12 lg:px-16 relative z-10">
+            <div class="max-w-3xl">
+              <h1 class="text-white mb-4">Contact</h1>
+              <p class="text-xl text-gray-300">
+                We staan klaar om al uw vragen te beantwoorden. Neem gerust
+                contact met ons op!
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Info Cards -->
+        <section class="py-16">
+          <div class="container mx-auto px-8 md:px-12 lg:px-16">
+            <!-- Contact Form & Info Section -->
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+              <!-- Contact Form -->
+              <div
+                class="bg-white p-8 rounded-lg shadow-sm border border-gray-200 h-full"
+              >
+                <div class="flex items-center gap-3 mb-6">
+                  <div
+                    class="w-12 h-12 bg-[#B8956A]/10 rounded-full flex items-center justify-center"
+                  >
+                    <!-- MessageSquare Icon -->
+                    <svg
+                      class="h-6 w-6 text-[#B8956A]"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="text-gray-900">Stuur ons een bericht</h2>
+                    <p class="text-gray-600 text-sm">
+                      Vul het formulier in en we nemen contact met u op
+                    </p>
+                  </div>
+                </div>
+
+                <form id="contactForm" class="space-y-6">
+                  <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                      <label
+                        for="firstName"
+                        data-slot="label"
+                        class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                      >
+                        Voornaam *
+                      </label>
+                      <input
+                        id="firstName"
+                        type="text"
+                        required
+                        placeholder="Uw voornaam"
+                        style="background-color: #f3f3f5"
+                        class="flex h-9 w-full min-w-0 rounded-md border-0 px-3 py-1 text-base outline-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        for="lastName"
+                        data-slot="label"
+                        class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                      >
+                        Achternaam *
+                      </label>
+                      <input
+                        id="lastName"
+                        type="text"
+                        required
+                        placeholder="Uw achternaam"
+                        style="background-color: #f3f3f5"
+                        class="flex h-9 w-full min-w-0 rounded-md border-0 px-3 py-1 text-base outline-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                      <label
+                        for="email"
+                        data-slot="label"
+                        class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                      >
+                        E-mailadres *
+                      </label>
+                      <input
+                        id="email"
+                        type="email"
+                        required
+                        placeholder="uw.email@voorbeeld.nl"
+                        style="background-color: #f3f3f5"
+                        class="flex h-9 w-full min-w-0 rounded-md border-0 px-3 py-1 text-base outline-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        for="phone"
+                        data-slot="label"
+                        class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                      >
+                        Telefoonnummer *
+                      </label>
+                      <input
+                        id="phone"
+                        type="tel"
+                        required
+                        placeholder="0612345678"
+                        style="background-color: #f3f3f5"
+                        class="flex h-9 w-full min-w-0 rounded-md border-0 px-3 py-1 text-base outline-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label
+                      for="subject"
+                      data-slot="label"
+                      class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                    >
+                      Onderwerp *
+                    </label>
+                    <input
+                      id="subject"
+                      type="text"
+                      required
+                      placeholder="Waar gaat uw bericht over?"
+                      style="background-color: #f3f3f5"
+                      class="flex h-9 w-full min-w-0 rounded-md border-0 px-3 py-1 text-base outline-none disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      for="message"
+                      data-slot="label"
+                      class="flex items-center gap-2 text-sm leading-none font-medium select-none"
+                    >
+                      Bericht *
+                    </label>
+                    <textarea
+                      id="message"
+                      required
+                      placeholder="Vertel ons waarmee we u kunnen helpen..."
+                      rows="5"
+                      style="background-color: #f3f3f5"
+                      class="resize-none flex min-h-16 w-full rounded-md border-0 px-3 py-2 text-base outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-sm mt-1 placeholder:text-gray-400 focus:ring-2 focus:ring-gray-400/50 transition-shadow border-input focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 field-sizing-content bg-input-background focus-visible:ring-[3px]"
+                    ></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    data-slot="button"
+                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 outline-none h-10 px-6 w-full bg-[#B8956A] hover:bg-[#A07D54] text-white"
+                  >
+                    <!-- Send Icon -->
+                    <svg
+                      class="h-5 w-5 mr-2"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"
+                      />
+                      <path d="m21.854 2.147-10.94 10.939" />
+                    </svg>
+                    Verstuur bericht
+                  </button>
+                </form>
+              </div>
+
+              <!-- Opening Hours & Quick Actions -->
+              <div class="flex flex-col h-full">
+                <!-- Opening Hours and Quick Actions side by side -->
+                <div class="grid md:grid-cols-2 gap-6 flex-1">
+                  <!-- Opening Hours -->
+                  <div
+                    class="bg-white p-8 rounded-lg shadow-sm border border-gray-200 flex flex-col h-full"
+                  >
+                    <div class="flex items-center gap-3 mb-6">
+                      <div
+                        class="w-12 h-12 bg-[#B8956A]/10 rounded-full flex items-center justify-center"
+                      >
+                        <!-- Clock Icon -->
+                        <svg
+                          class="h-6 w-6 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <circle cx="12" cy="12" r="10" />
+                          <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                      </div>
+                      <h2 class="text-gray-900">Openingstijden</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Maandag</span>
+                        <span class="text-gray-600">08:00 - 18:00</span>
+                      </div>
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Dinsdag</span>
+                        <span class="text-gray-600">08:00 - 18:00</span>
+                      </div>
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Woensdag</span>
+                        <span class="text-gray-600">08:00 - 18:00</span>
+                      </div>
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Donderdag</span>
+                        <span class="text-gray-600">08:00 - 20:00</span>
+                      </div>
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Vrijdag</span>
+                        <span class="text-gray-600">08:00 - 18:00</span>
+                      </div>
+                      <div
+                        class="flex justify-between py-2 border-b border-gray-100"
+                      >
+                        <span class="text-gray-900">Zaterdag</span>
+                        <span class="text-gray-600">09:00 - 17:00</span>
+                      </div>
+                      <div class="flex justify-between py-2">
+                        <span class="text-gray-900">Zondag</span>
+                        <span class="text-gray-600">Gesloten</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Quick Actions -->
+                  <div
+                    class="bg-white p-8 rounded-lg shadow-sm border border-gray-200 flex flex-col h-full"
+                  >
+                    <div class="flex items-center gap-3 mb-6">
+                      <div
+                        class="w-12 h-12 bg-[#B8956A]/10 rounded-full flex items-center justify-center"
+                      >
+                        <!-- Calendar Icon -->
+                        <svg
+                          class="h-6 w-6 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M8 2v4" />
+                          <path d="M16 2v4" />
+                          <rect width="18" height="18" x="3" y="4" rx="2" />
+                          <path d="M3 10h18" />
+                        </svg>
+                      </div>
+                      <h2 class="text-gray-900">Snelle acties</h2>
+                    </div>
+
+                    <div class="space-y-3 mb-6">
+                      <button
+                        data-slot="button"
+                        class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background text-foreground hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-9 px-4 py-2 has-[>svg]:px-3 w-full justify-start border-gray-300 hover:bg-[#B8956A]/5 hover:border-[#B8956A]"
+                      >
+                        <!-- Calendar Icon -->
+                        <svg
+                          class="h-5 w-5 mr-3 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M8 2v4" />
+                          <path d="M16 2v4" />
+                          <rect width="18" height="18" x="3" y="4" rx="2" />
+                          <path d="M3 10h18" />
+                        </svg>
+                        <span>Plan een afspraak</span>
+                      </button>
+                      <button
+                        data-slot="button"
+                        class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background text-foreground hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-9 px-4 py-2 has-[>svg]:px-3 w-full justify-start border-gray-300 hover:bg-[#B8956A]/5 hover:border-[#B8956A]"
+                      >
+                        <!-- User Icon -->
+                        <svg
+                          class="h-5 w-5 mr-3 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                          <circle cx="12" cy="7" r="4" />
+                        </svg>
+                        <span>Plan een proefrit</span>
+                      </button>
+                      <button
+                        data-slot="button"
+                        class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background text-foreground hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-9 px-4 py-2 has-[>svg]:px-3 w-full justify-start border-gray-300 hover:bg-[#B8956A]/5 hover:border-[#B8956A]"
+                      >
+                        <!-- Phone Icon -->
+                        <svg
+                          class="h-5 w-5 mr-3 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                          />
+                        </svg>
+                        <span>Bel ons direct</span>
+                      </button>
+                      <button
+                        data-slot="button"
+                        class="inline-flex items-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background text-foreground hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-9 px-4 py-2 has-[>svg]:px-3 w-full justify-start border-gray-300 hover:bg-[#B8956A]/5 hover:border-[#B8956A]"
+                      >
+                        <!-- Mail Icon -->
+                        <svg
+                          class="h-5 w-5 mr-3 text-[#B8956A]"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <rect width="20" height="16" x="2" y="4" rx="2" />
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                        <span>Mail ons</span>
+                      </button>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="border-t border-gray-200 my-6"></div>
+
+                    <!-- Route Section -->
+                    <div class="space-y-4">
+                      <div class="flex items-start gap-3">
+                        <!-- MapPin Icon -->
+                        <svg
+                          class="h-5 w-5 text-[#B8956A] mt-0.5 shrink-0"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                          />
+                          <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <div>
+                          <p class="text-sm text-gray-600">Hoofdstraat 123</p>
+                          <p class="text-sm text-gray-600">7901 AB Hoogeveen</p>
+                        </div>
+                      </div>
+                      <button
+                        data-slot="button"
+                        class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:shrink-0 outline-none h-9 px-4 py-2 border border-[#B8956A] bg-white text-[#B8956A] hover:bg-[#B8956A] hover:text-white w-full"
+                      >
+                        <!-- MapPin Icon -->
+                        <svg
+                          class="h-5 w-5 mr-2"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <path
+                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                          />
+                          <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Plan route</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Footer -->
+      <footer class="bg-gray-900 text-gray-300">
+        <!-- Main footer content -->
+        <div class="border-b border-gray-800">
+          <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              <!-- Company info & Social -->
+              <div>
+                <h3
+                  class="text-[#B8956A] tracking-wider mb-4"
+                  style="
+                    font-size: 1.5rem;
+                    font-family: system-ui, -apple-system, sans-serif;
+                  "
+                >
+                  VEENSTRA VERKOOP
+                </h3>
+                <p class="text-sm mb-4">
+                  Uw specialist in hoogwaardige occasions en lease aanbiedingen.
+                </p>
+                <div class="flex items-center gap-3">
+                  <a
+                    href="https://facebook.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-[#B8956A] transition-colors"
+                    aria-label="Facebook"
+                  >
+                    <!-- Facebook Icon -->
+                    <svg
+                      class="h-5 w-5"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-[#B8956A] transition-colors"
+                    aria-label="Instagram"
+                  >
+                    <!-- Instagram Icon -->
+                    <svg
+                      class="h-5 w-5"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      />
+                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://linkedin.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-[#B8956A] transition-colors"
+                    aria-label="LinkedIn"
+                  >
+                    <!-- LinkedIn Icon -->
+                    <svg
+                      class="h-5 w-5"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      />
+                      <rect width="4" height="12" x="2" y="9" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Navigation Menu -->
+              <div>
+                <h4 class="text-white mb-4">Navigatie</h4>
+                <ul class="space-y-2 text-sm">
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Occasions
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Lease aanbod
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Leasecalculator
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Onze voorwaarden
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Contact
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-gray-300 hover:text-[#B8956A] transition-colors"
+                    >
+                      Over ons
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Showroom Address -->
+              <div>
+                <h4 class="text-white mb-4">Adres Showroom</h4>
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-start gap-2">
+                    <!-- MapPin Icon -->
+                    <svg
+                      class="h-4 w-4 mt-0.5 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <div>
+                      <p>Hoofdstraat 123</p>
+                      <p>7900 AB Hoogeveen</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <!-- Phone Icon -->
+                    <svg
+                      class="h-4 w-4 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                    <a
+                      href="tel:0528123456"
+                      class="hover:text-[#B8956A] transition-colors"
+                    >
+                      0528 - 123 456
+                    </a>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <!-- Mail Icon -->
+                    <svg
+                      class="h-4 w-4 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <a
+                      href="mailto:info@veenstraverkoop.nl"
+                      class="hover:text-[#B8956A] transition-colors"
+                    >
+                      info@veenstraverkoop.nl
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Workshop Address -->
+              <div>
+                <h4 class="text-white mb-4">Adres Werkplaats</h4>
+                <div class="space-y-3 text-sm">
+                  <div class="flex items-start gap-2">
+                    <!-- MapPin Icon -->
+                    <svg
+                      class="h-4 w-4 mt-0.5 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                      />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <div>
+                      <p>Industrieweg 45</p>
+                      <p>7903 CD Hoogeveen</p>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <!-- Phone Icon -->
+                    <svg
+                      class="h-4 w-4 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                    <a
+                      href="tel:0528789012"
+                      class="hover:text-[#B8956A] transition-colors"
+                    >
+                      0528 - 789 012
+                    </a>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <!-- Mail Icon -->
+                    <svg
+                      class="h-4 w-4 shrink-0"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <a
+                      href="mailto:werkplaats@veenstraverkoop.nl"
+                      class="hover:text-[#B8956A] transition-colors"
+                    >
+                      werkplaats@veenstraverkoop.nl
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="py-6">
+          <div class="container mx-auto px-4">
+            <div
+              class="flex flex-col md:flex-row items-center justify-between gap-4 text-sm"
+            >
+              <p>
+                &copy; <span id="currentYear">2025</span> Veenstra Verkoop. Alle
+                rechten voorbehouden.
+              </p>
+              <p class="text-gray-400">
+                Powered by
+                <a
+                  href="https://websitedigitaal.nl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-[#B8956A] hover:underline"
+                >
+                  Website Digitaal
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Update current year dynamically
+      document.getElementById('currentYear').textContent =
+        new Date().getFullYear();
+    </script>
+
+    <script>
+      // Search functionality
+      const searchToggle = document.getElementById('searchToggle');
+      const searchDialog = document.getElementById('searchDialog');
+      const searchBackdrop = document.getElementById('searchBackdrop');
+      const searchClose = document.getElementById('searchClose');
+      const searchInput = document.getElementById('searchInput');
+
+      // Open search dialog
+      searchToggle.addEventListener('click', function () {
+        searchDialog.classList.remove('hidden');
+        // Focus on input after a brief delay to ensure it's visible
+        setTimeout(() => {
+          searchInput.focus();
+        }, 100);
+      });
+
+      // Close search dialog when clicking backdrop
+      searchBackdrop.addEventListener('click', function () {
+        searchDialog.classList.add('hidden');
+        searchInput.value = ''; // Clear search input
+      });
+
+      // Close search dialog when clicking close button
+      searchClose.addEventListener('click', function () {
+        searchDialog.classList.add('hidden');
+        searchInput.value = ''; // Clear search input
+      });
+
+      // Close search dialog when clicking on suggestion links
+      const suggestionLinks = document.querySelectorAll('#searchDialog a');
+      suggestionLinks.forEach((link) => {
+        link.addEventListener('click', function () {
+          searchDialog.classList.add('hidden');
+          searchInput.value = ''; // Clear search input
+        });
+      });
+
+      // Close search dialog when pressing Escape key
+      document.addEventListener('keydown', function (event) {
+        if (
+          event.key === 'Escape' &&
+          !searchDialog.classList.contains('hidden')
+        ) {
+          searchDialog.classList.add('hidden');
+          searchInput.value = ''; // Clear search input
+        }
+      });
+
+      // Optional: Handle search input (you can add your search logic here)
+      searchInput.addEventListener('input', function (event) {
+        const query = event.target.value;
+        // Add your search logic here
+        console.log('Search query:', query);
+      });
+    </script>
+  </body>
+</html>
